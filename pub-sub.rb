@@ -1,9 +1,6 @@
 # Pub-Sub. Ruby 3.1.0. Working version.
 
-
-
 class PubSub
-  
   def initialize tasks = nil
     @@list_of_tasks = []
   end
